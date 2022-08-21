@@ -1,4 +1,4 @@
-const button = document.querySelector('#btn');
+const button = document.querySelector('#btn-one');
 
 button.addEventListener('click', function(e) {
     e.preventDefault();
@@ -27,4 +27,22 @@ button.addEventListener('click', function(e) {
             popup: 'animate__animated animate__fadeOutUp'
         }
         })
+})
+
+const btnAnswer = document.querySelector('#btn-two');
+
+btnAnswer.addEventListener('click', function(e) {
+    e.preventDefault();
+    const answerOne = document.querySelector('#right-answer-one')
+    answerOne.classList.add('rightAnswer');
+    const answerTwo = document.querySelector('#right-answer-two')
+    answerTwo.classList.add('rightAnswer');
+    const answerThree = document.querySelector('#right-answer-three')
+    answerThree.classList.add('rightAnswer');
+    const answerFour = document.querySelector('#right-answer-four')
+    answerFour.classList.add('rightAnswer');
+    const answerFive = document.querySelector('#right-answer-five')
+    answerFive.classList.add('rightAnswer');
+    const answerSix = document.querySelector('#right-answer-six')
+    answerSix.classList.add('rightAnswer');
 })

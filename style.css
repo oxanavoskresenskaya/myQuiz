@@ -1,5 +1,5 @@
 body {
-    background-image: url('https://cdn.glitch.global/2ec67c85-1400-4a0b-b733-fbdb83b01513/1.jpg?v=1657804358502');
+    background-image: url('https://cdn.glitch.global/2ec67c85-1400-4a0b-b733-fbdb83b01513/photo.jpg?v=1661075380855');
     background-size: cover;
 }
 .header {
@@ -38,15 +38,19 @@ input{
     display: flex;
     flex-direction: column;
 }
-#btn {
+#btn-one, #btn-two {
     background-color: #af58d4; 
     color: white;
     width: 60%;
     padding: 15px;
     font-size: 20px;
-    margin-top: 10px;
+    margin: auto;
     border: 1px solid black;
-    margin: auto
+    
+}
+.rightAnswer {
+    background-color: #af58d4;
+    width: 200px;
 }
 
 @media all and (max-width: 1000px) {
