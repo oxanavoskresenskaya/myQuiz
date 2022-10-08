@@ -58,6 +58,9 @@ input{
         width: 70%;
         margin-left: 10px;
 }
+  img {
+    width: 80%;
+  }
 }
 
 @media all and (max-width: 500px) {
@@ -65,6 +68,7 @@ input{
         font-size: 40px;
         text-align: center;
     }
+ 
     form {
         width: 90%;
         margin-left: 10px;
