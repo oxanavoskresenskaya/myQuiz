@@ -18,6 +18,9 @@ button.addEventListener('click', function(e) {
     if (document.querySelector('#answer-five').checked) {
         points++;
     }
+    if (document.querySelector('#answer-six').checked) {
+        points++;
+    }
     Swal.fire({
         title: `Ваши очки: ${points}`,
         showClass: {
